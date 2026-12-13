@@ -1,3 +1,11 @@
+## [1.0.1](https://github.com/rjlee/actual-auto-reconcile/compare/v1.0.0...v1.0.1) (2026-12-13)
+
+
+### Bug Fixes
+
+* **ci:** bump Node.js to 26.13.0 for semantic-release 26 ([01f9ad6](https://github.com/rjlee/actual-auto-reconcile/commit/01f9ad6f79759549055d773188b1be8e7f81e526))
+* preserve caught error in config loader ([b5a29e5](https://github.com/rjlee/actual-auto-reconcile/commit/b5a29e51464989c1154b1bcb408f569f0b222e2d))
+
 # 1.0.0 (2025-11-07)
 
 
